@@ -22,7 +22,7 @@ A professional and responsive digital resume developed using HTML and CSS.
 ## Projects Included
 - TaskFlow Dashboard
 - StudentHub Management System
-
+- Nova Ai Chatbot
 ## Portfolio
 [View My Portfolio](https://snavinkumar102008-ctrl.github.io/week-01-portfolio/)
 
